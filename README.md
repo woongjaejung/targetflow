@@ -2,7 +2,34 @@
 
 **From evidence to the next research question.** A local research workbench for reviewing lung adenocarcinoma targets, preserving evidence, and recording human-approved validation requests.
 
+![TargetFlow research workspace showing TCGA-LUAD expression, target candidates, and KRAS evidence](docs/assets/research-workspace.png)
+
+*Actual application screenshot, captured in an isolated demo workspace using pinned public evidence and example study records.*
+
 TargetFlow combines published expression statistics, disease associations, and cell-model dependency measurements in an English-first interface with a Korean language toggle. An optional AI lab compares evidence summaries across model settings, response times, token usage, and estimated cost.
+
+<details>
+<summary>More screens: evidence review, AI lab, and Korean mobile layout</summary>
+
+### Evidence review
+
+Saved evidence, cited observations, and a question to test remain attached to the review draft. Human approval is a separate action.
+
+![TargetFlow review board with a saved KRAS draft, cited evidence brief, and approval form](docs/assets/evidence-review.png)
+
+### AI lab
+
+Model settings, token accounting, estimated cost, and output checks in the actual dashboard. **This capture uses fixture mode: the displayed timing, tokens, and cost are test values, not a live model benchmark. No paid API call was made for these screenshots.**
+
+![TargetFlow AI lab in explicitly labelled fixture mode with model settings and comparison metrics](docs/assets/ai-lab-fixture.png)
+
+### Korean on a narrow screen
+
+The same research workspace at a 390-pixel browser width with Korean selected. This is a responsive browser capture, not a physical-device test. Example study names and gene identifiers retain their original text.
+
+![TargetFlow Korean research workspace at a mobile-sized browser width](docs/assets/research-ko-mobile.png)
+
+</details>
 
 ## What you can do
 
@@ -69,4 +96,4 @@ Run `npm run build` from `apps/web` for TypeScript validation and a production a
 
 ## Repository scope
 
-This public repository contains source code, tests, synthetic examples, small attributed public-data extracts, dependency lock files, and curated technical documentation. Credentials, user studies, local databases, raw downloaded datasets, generated assets, provider response logs, and private development notes are excluded. Third-party data retains its own terms; see the source guide and the included [upstream MIT notice](docs/third-party/deconveil-MIT.txt).
+This public repository contains source code, tests, synthetic examples, small attributed public-data extracts, dependency lock files, curated technical documentation, and reviewed demo screenshots. Credentials, user studies, local databases, raw downloaded datasets, generated build files, provider response logs, and private development notes are excluded. Third-party data retains its own terms; see the source guide and the included [upstream MIT notice](docs/third-party/deconveil-MIT.txt).
