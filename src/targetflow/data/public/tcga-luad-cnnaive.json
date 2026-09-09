@@ -1,0 +1,212 @@
+{
+  "source": "TCGA-LUAD",
+  "accession": "TCGA-LUAD",
+  "assay": "RNA-seq",
+  "disease": "lung_adenocarcinoma",
+  "contrast": "TCGA-LUAD tumour versus matched adjacent normal tissue",
+  "cohort": {
+    "pairs": 45,
+    "tumour_samples": 45,
+    "normal_samples": 45
+  },
+  "method": "Author-released CN-naive PyDESeq2 results",
+  "adjustment": "Benjamini-Hochberg per-model FDR; published padj preserved",
+  "selection_scope": "all_tested_genes",
+  "tested_gene_count": 19830,
+  "reported_gene_count": 19830,
+  "reporting_filter": "normal mean >10 then no significance filter",
+  "commit": "f0d535a81c9d8b6abcabb2b27790338ed3bbf711",
+  "source_url": "https://raw.githubusercontent.com/kdavydzenka/deconveilCaseStudies/f0d535a81c9d8b6abcabb2b27790338ed3bbf711/results_tcga/LUAD/new/res_CNnaive.csv",
+  "article_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014134",
+  "raw_sha256": "0c92841e230d5efb40da35aab3e4b71b7c796edf0f671b1f232cd76543a7d840",
+  "raw_size": 2934752,
+  "pairing": "45 matched sample pairs reported; patient blocking in the fitted model not confirmed",
+  "estimation_note": "Author-reported estimates preserved; exact fitting and shrinkage settings not reconstructed",
+  "terms": "Author repository MIT license; cite Davydzenka et al. and retain attribution.",
+  "license_url": "https://github.com/kdavydzenka/deconveilCaseStudies/blob/f0d535a81c9d8b6abcabb2b27790338ed3bbf711/LICENSE",
+  "schema_version": 1,
+  "selected_raw": {
+    "KRAS": {
+      "": "KRAS",
+      "baseMean": "2388.3274883759414",
+      "log2FoldChange": "0.7252553539581403",
+      "lfcSE": "0.1308783143290099",
+      "stat": "5.638847412781091",
+      "pvalue": "1.7119214625809665e-08",
+      "padj": "5.6260196557806703e-08",
+      "padj_stageR": "2.1090583128094287e-08",
+      "DE_confirmed": "1.0"
+    },
+    "EGFR": {
+      "": "EGFR",
+      "baseMean": "8591.85607120903",
+      "log2FoldChange": "0.9854332089866523",
+      "lfcSE": "0.23509476228061843",
+      "stat": "4.396567237836089",
+      "pvalue": "1.0997630395825777e-05",
+      "padj": "2.6316279805626304e-05",
+      "padj_stageR": "1.3548894803008522e-05",
+      "DE_confirmed": "1.0"
+    },
+    "MET": {
+      "": "MET",
+      "baseMean": "8499.687720468068",
+      "log2FoldChange": "1.3043297415016548",
+      "lfcSE": "0.22575468982659136",
+      "stat": "5.9815780469786635",
+      "pvalue": "2.2098612663687546e-09",
+      "padj": "7.928631972515362e-09",
+      "padj_stageR": "2.7225117365862577e-09",
+      "DE_confirmed": "1.0"
+    },
+    "ERBB2": {
+      "": "ERBB2",
+      "baseMean": "8653.57804467082",
+      "log2FoldChange": "0.7658736303691055",
+      "lfcSE": "0.1293049845289625",
+      "stat": "6.0230427455447115",
+      "pvalue": "1.7116821322437611e-09",
+      "padj": "6.217742568674442e-09",
+      "padj_stageR": "2.1087634618783412e-09",
+      "DE_confirmed": "1.0"
+    },
+    "ALK": {
+      "": "ALK",
+      "baseMean": "22.954280958663563",
+      "log2FoldChange": "0.5754569559486913",
+      "lfcSE": "0.2689351272294746",
+      "stat": "0.48632597776541425",
+      "pvalue": "0.6267360636133432",
+      "padj": "0.6732738604628545",
+      "padj_stageR": "0.772128239404361",
+      "DE_confirmed": "0.0"
+    },
+    "TP53": {
+      "": "TP53",
+      "baseMean": "2172.9895442947977",
+      "log2FoldChange": "0.7797248682582886",
+      "lfcSE": "0.09667013052382464",
+      "stat": "8.143127089828797",
+      "pvalue": "3.851975674838785e-16",
+      "padj": "2.5546714927108064e-15",
+      "padj_stageR": "4.745568938373081e-16",
+      "DE_confirmed": "1.0"
+    },
+    "KEAP1": {
+      "": "KEAP1",
+      "baseMean": "2573.3715395478484",
+      "log2FoldChange": "0.22485100805794722",
+      "lfcSE": "0.08977248984650266",
+      "stat": "2.52764282837735",
+      "pvalue": "0.011483110602474955",
+      "padj": "0.017903143584171582",
+      "padj_stageR": "0.014146998213660434",
+      "DE_confirmed": "1.0"
+    }
+  },
+  "selected_sha256": "854efa19b44eb9e74cd511573dfc889972b527f2b21bd8b9d35b57d52df1adf0",
+  "sha256": "1569c5592abbeeb136071898be15e30bfdf86c85f57e20874377196e7ef7acc3",
+  "retrieved_at": "2026-09-09T05:39:18.209526+00:00",
+  "records": [
+    {
+      "gene_id": "ENSG00000133703",
+      "gene_symbol": "KRAS",
+      "log2_fold_change": 0.7252553539581403,
+      "padj": 5.6260196557806703e-08,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000146648",
+      "gene_symbol": "EGFR",
+      "log2_fold_change": 0.9854332089866523,
+      "padj": 2.6316279805626304e-05,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000105976",
+      "gene_symbol": "MET",
+      "log2_fold_change": 1.3043297415016548,
+      "padj": 7.928631972515362e-09,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000141736",
+      "gene_symbol": "ERBB2",
+      "log2_fold_change": 0.7658736303691055,
+      "padj": 6.217742568674442e-09,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000171094",
+      "gene_symbol": "ALK",
+      "log2_fold_change": 0.5754569559486913,
+      "padj": 0.6732738604628545,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000141510",
+      "gene_symbol": "TP53",
+      "log2_fold_change": 0.7797248682582886,
+      "padj": 2.5546714927108064e-15,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000079999",
+      "gene_symbol": "KEAP1",
+      "log2_fold_change": 0.22485100805794722,
+      "padj": 0.017903143584171582,
+      "status": "available"
+    }
+  ],
+  "reported_records": [
+    {
+      "gene_id": "ENSG00000133703",
+      "gene_symbol": "KRAS",
+      "log2_fold_change": 0.7252553539581403,
+      "padj": 5.6260196557806703e-08,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000146648",
+      "gene_symbol": "EGFR",
+      "log2_fold_change": 0.9854332089866523,
+      "padj": 2.6316279805626304e-05,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000105976",
+      "gene_symbol": "MET",
+      "log2_fold_change": 1.3043297415016548,
+      "padj": 7.928631972515362e-09,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000141736",
+      "gene_symbol": "ERBB2",
+      "log2_fold_change": 0.7658736303691055,
+      "padj": 6.217742568674442e-09,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000171094",
+      "gene_symbol": "ALK",
+      "log2_fold_change": 0.5754569559486913,
+      "padj": 0.6732738604628545,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000141510",
+      "gene_symbol": "TP53",
+      "log2_fold_change": 0.7797248682582886,
+      "padj": 2.5546714927108064e-15,
+      "status": "available"
+    },
+    {
+      "gene_id": "ENSG00000079999",
+      "gene_symbol": "KEAP1",
+      "log2_fold_change": 0.22485100805794722,
+      "padj": 0.017903143584171582,
+      "status": "available"
+    }
+  ]
+}

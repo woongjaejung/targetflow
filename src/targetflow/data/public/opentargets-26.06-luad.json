@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "source": "Open Targets",
+  "endpoint": "https://api.platform.opentargets.org/api/v4/graphql",
+  "release": "26.06",
+  "retrieved_at": "2026-09-09T03:57:36.259345+00:00",
+  "query": {
+    "query": "query TargetFlowLuad($disease: String!, $genes: [String!]!) {\n  meta { dataVersion { year month iteration } }\n  disease(efoId: $disease) {\n    id name\n    associatedTargets(Bs: $genes, enableIndirect: false, page: {index: 0, size: 20}) {\n      count rows { target { id approvedSymbol } score datasourceScores { id score } }\n    }\n  }\n}",
+    "variables": {
+      "disease": "MONDO_0005061",
+      "genes": [
+        "ENSG00000133703",
+        "ENSG00000146648",
+        "ENSG00000105976",
+        "ENSG00000141736",
+        "ENSG00000171094",
+        "ENSG00000141510",
+        "ENSG00000079999"
+      ]
+    }
+  },
+  "raw_response": "{\"data\":{\"meta\":{\"dataVersion\":{\"year\":\"26\",\"month\":\"06\",\"iteration\":null}},\"disease\":{\"id\":\"MONDO_0005061\",\"name\":\"lung adenocarcinoma\",\"associatedTargets\":{\"count\":7,\"rows\":[{\"target\":{\"id\":\"ENSG00000146648\",\"approvedSymbol\":\"EGFR\"},\"score\":0.7744435748658476,\"datasourceScores\":[{\"id\":\"intogen\",\"score\":0.89979747617232},{\"id\":\"eva_somatic\",\"score\":0.8517681792807411},{\"id\":\"eva\",\"score\":0.7193847771737517},{\"id\":\"clinical_precedence\",\"score\":0.6619148537826977},{\"id\":\"cancer_gene_census\",\"score\":0.607930797611621},{\"id\":\"cancer_biomarkers\",\"score\":0.8274613634158176},{\"id\":\"europepmc\",\"score\":0.9923192489141994}]},{\"target\":{\"id\":\"ENSG00000141510\",\"approvedSymbol\":\"TP53\"},\"score\":0.7264658008794671,\"datasourceScores\":[{\"id\":\"intogen\",\"score\":0.9066612367713315},{\"id\":\"eva_somatic\",\"score\":0.8372744141704624},{\"id\":\"cancer_gene_census\",\"score\":0.607930797611621},{\"id\":\"europepmc\",\"score\":0.9162698343922743}]},{\"target\":{\"id\":\"ENSG00000133703\",\"approvedSymbol\":\"KRAS\"},\"score\":0.7028458143314119,\"datasourceScores\":[{\"id\":\"intogen\",\"score\":0.9066612367713315},{\"id\":\"cancer_gene_census\",\"score\":0.607930797611621},{\"id\":\"eva_somatic\",\"score\":0.547137717850459},{\"id\":\"cancer_biomarkers\",\"score\":0.9285669064556789},{\"id\":\"europepmc\",\"score\":0.9591579437867949}]},{\"target\":{\"id\":\"ENSG00000141736\",\"approvedSymbol\":\"ERBB2\"},\"score\":0.6418818985148245,\"datasourceScores\":[{\"id\":\"eva_somatic\",\"score\":0.8077542733932408},{\"id\":\"clinical_precedence\",\"score\":0.606749723556371},{\"id\":\"cancer_biomarkers\",\"score\":0.9471757543886921},{\"id\":\"cancer_gene_census\",\"score\":0.4559480982087158},{\"id\":\"intogen\",\"score\":0.2774082077424075},{\"id\":\"europepmc\",\"score\":0.7544374199062522}]},{\"target\":{\"id\":\"ENSG00000079999\",\"approvedSymbol\":\"KEAP1\"},\"score\":0.61331566786036,\"datasourceScores\":[{\"id\":\"intogen\",\"score\":0.8436227431259361},{\"id\":\"cancer_gene_census\",\"score\":0.607930797611621},{\"id\":\"europepmc\",\"score\":0.5963517063195032}]},{\"target\":{\"id\":\"ENSG00000171094\",\"approvedSymbol\":\"ALK\"},\"score\":0.48815936360962275,\"datasourceScores\":[{\"id\":\"cancer_gene_census\",\"score\":0.607930797611621},{\"id\":\"clinical_precedence\",\"score\":0.4872536479929535},{\"id\":\"cancer_biomarkers\",\"score\":0.9717353218761373},{\"id\":\"eva_somatic\",\"score\":0.19453785523571876},{\"id\":\"europepmc\",\"score\":0.8871205576651614}]},{\"target\":{\"id\":\"ENSG00000105976\",\"approvedSymbol\":\"MET\"},\"score\":0.3848530113636222,\"datasourceScores\":[{\"id\":\"cancer_gene_census\",\"score\":0.4559480982087158},{\"id\":\"cancer_biomarkers\",\"score\":0.8897742701710087},{\"id\":\"intogen\",\"score\":0.4403574581119549},{\"id\":\"clinical_precedence\",\"score\":0.16587222943167076},{\"id\":\"europepmc\",\"score\":0.8235597292287263}]}]}}}}",
+  "raw_sha256": "f6dc4118b8957b624c38178d13616a28e6cf85a5a7ea1c6cf7d47b9b1b91b3f2",
+  "license_url": "https://platform-docs.opentargets.org/data-access"
+}
