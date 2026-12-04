@@ -8,6 +8,18 @@
 
 TargetFlow combines published expression statistics, disease associations, and cell-model dependency measurements in an English-first interface with a Korean language toggle. An optional AI lab compares evidence summaries across model settings, response times, token usage, and estimated cost.
 
+## Demo
+
+![Walkthrough of TargetFlow: creating a public-evidence study, selecting KRAS and a cell model, reading the evidence brief, saving a draft, approving it, recording a request, and running the AI lab in fixture mode](docs/assets/demo-walkthrough.gif)
+
+*A 77-second recording of the actual application in an isolated test workspace, using pinned public evidence and example names. The AI lab part runs in fixture mode: its timing, tokens, and cost are test values, and no paid API call was made. The caption bar and pointer marker were added for the recording; the application screens are unedited. [Full-resolution MP4](docs/assets/demo-walkthrough.mp4).*
+
+## How it works
+
+![TargetFlow workflow: public data, validated study, researcher selection, review draft, reviewer approval, and one request record; a separate optional AI lab calls a model, checks output structure, and records a human review of meaning](docs/assets/workflow.png)
+
+The research workflow makes no model call, and each request needs an explicit approval first. The AI lab is optional, keeps its runs in a separate database, and its output never enters a study, a draft, or an approval. CSV upload, not shown here, feeds a separate synthetic exercise. See [architecture](docs/ARCHITECTURE.md) for details.
+
 <details>
 <summary>More screens: evidence review, AI lab, and Korean mobile layout</summary>
 

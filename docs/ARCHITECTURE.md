@@ -4,6 +4,8 @@ TargetFlow is a local single-user application: React and TypeScript render the i
 
 ## Research workflow
 
+![TargetFlow workflow from public data to one approved request record, with the optional AI lab as a separate path](assets/workflow.png)
+
 1. **Input:** a public-study request loads verified packaged data, or a CSV upload enters a separate synthetic-evidence exercise.
 2. **Evidence:** server modules validate source metadata, selected records, hashes, numerical values, and missingness. They construct a versioned study bundle.
 3. **Selection:** the researcher chooses a target and an allowed cell model and writes a rationale. The server copies the stored study evidence into a proposal snapshot.
