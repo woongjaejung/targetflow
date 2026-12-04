@@ -52,6 +52,22 @@ This is the versioned table in the code, not a claim that these are current pric
 
 Unknown or invalid usage, unmatched response models, or unexpected processing tiers yield unknown cost. Estimates do not include taxes, account discounts, other processing tiers, or automatic future pricing updates.
 
+## Recorded live measurements (2026-09-09)
+
+Three live calls were made through this lab on 2026-09-09: one call per setting, with the same `tcga-kras` case, input fingerprint, prompt version `evidence-comparison-v1`, English output, and a 2000-token output limit.
+
+| Model / effort | Full response latency | Input tokens | Output tokens | Reasoning tokens (within output) | Estimated cost (USD) | Structural check | Human meaning review |
+|---|---:|---:|---:|---:|---:|---|---|
+| `gpt-5.6-luna` / `low` | 5.71 s | 521 | 372 | 107 | 0.0005506 | pass | **fail** |
+| `gpt-5.6-luna` / `none` | 3.25 s | 521 | 273 | 0 | 0.0004318 | pass | pass |
+| `gpt-5.6-terra` / `low` | 4.97 s | 521 | 271 | 0 | 0.0042940 | pass | pass |
+
+Cached-input and cache-write tokens were 0 in all three calls. The total estimated cost is USD 0.0052764, calculated from the dated price table below; it is not a billing statement.
+
+The human meaning review was recorded by the project author on 2026-12-04. All three outputs kept the four values and source identifiers, so all three passed the structural check. The `luna` / `low` output failed the meaning review: it described a Chronos gene effect of -0.154 in HCC-827, which is close to zero, as "model-specific dependency", and its proposed question presupposed that dependency. The other two reported the value without interpreting it. This is the gap described under the evaluation boundary below.
+
+One call per setting is a record that the pipeline ran end to end, not a benchmark. Latency varies between calls, and these three rows do not rank the models on speed, cost, or quality. The `tcga-alk` and `legacy-kras` cases and Korean output have not been run live.
+
 ## Evaluation boundary
 
 An output can preserve every number while overstating its meaning. Tests deliberately cover that case. Structural success is not a hallucination-free certificate, proof of efficacy, or experiment authorization. The `browser-test` workspace always uses fixture responses; its usage and timing are test data, never live model measurements.

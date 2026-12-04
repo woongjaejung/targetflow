@@ -79,7 +79,7 @@ Open [TargetFlow](http://127.0.0.1:5180). The [interactive API reference](http:/
 
 Create a local `.env` from `.env.example` if you do not already have one, and enter your own API key there. Keep this file private. `OPENAI_MODEL` and `OPENAI_REASONING_EFFORT` set defaults; the AI lab dropdowns apply to an individual run. Only an explicit Run action calls the provider.
 
-The lab records full response latency, token breakdown, estimated cost, and value/source checks in a separate database. Its price table is a dated snapshot, and model availability depends on the provider account. Review [AI lab settings and limitations](docs/AI_LAB.md) before making paid calls.
+The lab records full response latency, token breakdown, estimated cost, and value/source checks in a separate database. Its price table is a dated snapshot, and model availability depends on the provider account. Review [AI lab settings and limitations](docs/AI_LAB.md) before making paid calls. Three recorded live calls, one per setting, are listed under [recorded live measurements](docs/AI_LAB.md#recorded-live-measurements-2026-09-09).
 
 ## Documentation
 
